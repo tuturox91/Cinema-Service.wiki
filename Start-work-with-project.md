@@ -18,7 +18,7 @@
     * In **Default Charset** drop-down list use **UTF-8**.
     * In **Default Collation** drop-down list use **utf8_general_ci**.
 
-*You don't need create tables manually. Hibernate will do everything for you.*
+*You don't need to create tables manually. Hibernate will do everything for you.*
 ***
 ## Automated Initialization
 
