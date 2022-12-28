@@ -22,7 +22,9 @@
 ***
 ## Automated Initialization
 
-In utils package you can find DataInitializer. His automaticly add first User and Admin:
+In utils package you can find DataInitializer class. His automaticly add first User and Admin to DB:
+
+You can login used this info:
 
 Admin:
 * login: admin@mail.com
