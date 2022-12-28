@@ -1,3 +1,4 @@
+# Main setup
 1. At start, you need to fork this repository.
 2. To run this project, you need to make sure you have the following components installed:
    * Some kind of IDE e.g. IntelliJ IDEA Ultimate ([download here](https://www.jetbrains.com/idea/download/#section=windows))
@@ -13,6 +14,8 @@
 
 *You don't need create tables manually. Hibernate will do everything for you.*
 ***
+## Automated Initialization
+
 In utils package you can find DataInitializer. His automaticly add first User and Admin:
 
 Admin:
@@ -24,6 +27,8 @@ User:
 * password: user1234
 
 ***
+## Endpoints
+
 For work with endpoints better to use [Postman](https://www.postman.com/downloads/).
 
 *List of available end-points:*
