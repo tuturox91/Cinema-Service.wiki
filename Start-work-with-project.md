@@ -1,3 +1,9 @@
+1. [Main setup](#Main-setup)
+2. [Automated Initialization](#Automated-Initialization)
+3. [Endpoints](#Endpoints)
+
+***
+
 # Main setup
 1. At start, you need to fork this repository.
 2. To run this project, you need to make sure you have the following components installed:
