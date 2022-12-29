@@ -1,5 +1,5 @@
 1. [Main setup](#Main-setup)
-2. [Automated Initialization](#Automated-Initialization)
+2. [Automated Data Initialization](#Automated-Data-Initialization)
 3. [Endpoints](#Endpoints)
 
 ***
@@ -19,6 +19,19 @@
     * In **Default Collation** drop-down list use **utf8_general_ci**.
 
 *You don't need to create tables manually. Hibernate will do everything for you.*
+***
+## Change application poperties
+
+Setup connection and driver in src -> main -> resources -> application.properties:
+
+```
+db.driver= YOURE DRIVER
+db.url= YOURE DB URL
+db.user=YOURE USER LOGIN
+db.password= YOURE USER PASSWORD
+```
+ 
+
 ***
 ## Automated Data Initialization
 
