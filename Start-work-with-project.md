@@ -1,6 +1,7 @@
 1. [Main setup](#Main-setup)
-2. [Automated Data Initialization](#Automated-Data-Initialization)
-3. [Endpoints](#Endpoints)
+2. [Change application poperties](#Change-application-poperties)
+3. [Automated Data Initialization](#Automated-Data-Initialization)
+4. [Endpoints](#Endpoints)
 
 ***
 
