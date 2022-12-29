@@ -23,7 +23,7 @@
 ***
 ## Change application poperties
 
-Setup connection and driver in src -> main -> resources -> application.properties:
+Setup connection and driver in file: src -> main -> resources -> application.properties
 
 ```
 db.driver= YOURE DRIVER
