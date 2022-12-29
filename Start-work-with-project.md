@@ -20,7 +20,7 @@
 
 *You don't need to create tables manually. Hibernate will do everything for you.*
 ***
-## Automated Initialization
+## Automated Data Initialization
 
 In utils package you can find DataInitializer class. His automaticly add first User and Admin to DB:
 
